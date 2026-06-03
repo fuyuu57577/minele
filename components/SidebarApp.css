@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sidebar-app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Header */
+.sb-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  flex-shrink: 0;
+}
+
+.sb-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4f9cf9;
+  letter-spacing: 1px;
+}
+
+/* Buttons */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.btn-pick {
+  background: #4f9cf9;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-clear {
+  background: transparent;
+  color: #f87171;
+  border: 1px solid #f87171;
+}
+
+.btn-icon {
+  background: #21262d;
+  color: #8b949e;
+  padding: 5px 8px;
+  font-size: 14px;
+}
+
+/* Hint */
+.sb-hint {
+  font-size: 12px;
+  color: #6e7681;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+/* Result area */
+.sb-result {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sb-actions {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  flex-shrink: 0;
+}
+
+.sb-actions button {
+  flex: 1;
+  background: #21262d;
+  color: #c9d1d9;
+}
+
+/* HTML display */
+.html-display {
+  flex: 1;
+  overflow: auto;
+  padding: 8px 0;
+  font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+
+.hl-line {
+  display: flex;
+  align-items: flex-start;
+  padding: 1px 4px 1px 12px;
+  gap: 4px;
+  white-space: pre;
+}
+
+.hl-line:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.hl-line-content {
+  flex: 1;
+  overflow: hidden;
+}
+
+.hl-copy-btn {
+  flex-shrink: 0;
+  padding: 0 5px;
+  height: 20px;
+  font-size: 11px;
+  background: #21262d;
+  color: #8b949e;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.1s;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.hl-line:hover .hl-copy-btn {
+  opacity: 1;
+}
+
+.hl-copy-btn.done {
+  color: #3fb950;
+  opacity: 1;
+}
+
+/* Syntax colors */
+.hl-t { color: #79c0ff; }   /* tag name */
+.hl-a { color: #7ee787; }   /* attribute name */
+.hl-v { color: #ffa657; }   /* attribute value */
+.hl-p { color: #8b949e; }   /* punctuation < > */
